@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP Protocol](https://img.shields.io/badge/MCP-1.6.0-green.svg)](https://modelcontextprotocol.io/)
 [![DeepSeek API](https://img.shields.io/badge/API-DeepSeek%20Search%20%26%20Fetch-blueviolet)](https://api-docs.deepseek.com/zh-cn/guides/search/)
+[![StarkL/deepseek-search-mcp MCP server](https://glama.ai/mcp/servers/StarkL/deepseek-search-mcp/badges/score.svg)](https://glama.ai/mcp/servers/StarkL/deepseek-search-mcp)
 
 **DeepSeek Search MCP** 是基于 DeepSeek 官方最新发布的 [网页搜索 (Search) 与网页抓取 (Fetch) 接口](https://api-docs.deepseek.com/zh-cn/guides/search/) 构建的标准 Model Context Protocol (MCP) 服务。
 
